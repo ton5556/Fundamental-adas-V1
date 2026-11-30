@@ -1,4 +1,4 @@
-# ADAS Auto-Calibration v2 — Windows-first
+# ADAS Auto-Calibration 
 
 ## Included
 - Webcam and MP4 input.
@@ -61,3 +61,5 @@ Hailo-compatible tracking stage. The lane/collision logic stays backend-independ
   buzzer, or GPIO outputs.
 - Research prototype only. Do not connect to vehicle steering/braking or rely on it as a
   certified safety system.
+
+Claude 
