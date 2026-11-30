@@ -1,0 +1,22 @@
+{
+  "camera": {
+    "fixed_forward_facing": true,
+    "width": 1280,
+    "height": 720
+  },
+  "detector": {
+    "backend": "yolo",
+    "model": "yolov8n.pt",
+    "confidence": 0.35,
+    "image_size": 640
+  },
+  "lane": {
+    "mode": "hybrid",
+    "optional_lane_segmentation_model": null
+  },
+  "collision": {
+    "mode": "monocular_bbox_expansion_ttc",
+    "caution_seconds": 3.0,
+    "danger_seconds": 1.5
+  }
+}
